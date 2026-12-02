@@ -1,7 +1,7 @@
 # 🌌 Hello Universe!! 👋
 
 <p>
-  <a href="https://albertjtan.com"><img src="https://img.shields.io/badge/-albertjtan.com-808080?style=flat-square&amp;labelColor=42F5D4&amp;logo=google-chrome&amp;logoColor=fff&amp;link=https://albertjtan.com" alt="Website Badge"></a>
+  <a href="https://bilbatez.dev"><img src="https://img.shields.io/badge/-albertjtan.com-808080?style=flat-square&amp;labelColor=42F5D4&amp;logo=google-chrome&amp;logoColor=fff&amp;link=https://bilbatez.dev" alt="Website Badge"></a>
   <a href="https://medium.com/@albertjtan"><img src="https://img.shields.io/badge/-@albertjtan-808080?style=flat-square&amp;labelColor=14c767&amp;logo=Medium&amp;link=https://medium.com/@serbis" alt="Medium Badge"></a>
   <a href="https://www.linkedin.com/in/albertjt/"><img src="https://img.shields.io/badge/-@albertjt-808080?style=flat-square&amp;labelColor=0077B5&amp;logo=LinkedIn&amp;link=https://www.linkedin.com/in/albertjtan/" alt="LinkedIn Badge"></a>
   <a href="https://dev.to/albertjt"><img src="https://img.shields.io/badge/-@albertjt-808080?style=flat-square&amp;labelColor=0A0A0A&amp;logo=dev.to&amp;link=https://dev.to/spiderpig86" alt="DevTo Badge"></a>
@@ -21,7 +21,6 @@ I'm Albert, a software engineer at [Bank of America](https://www.bankofamerica.c
 
 ## 🧰 Tech Stack
 <p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" alt="java" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="scala" width="40" height="40" />
@@ -31,11 +30,9 @@ I'm Albert, a software engineer at [Bank of America](https://www.bankofamerica.c
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="spring" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="docker" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="googlecloud" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-original.svg" alt="ubuntu" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="intellij idea" width="40" height="40" />
